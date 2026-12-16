@@ -26,7 +26,7 @@ class MyHomePage extends StatelessWidget {
     return Scaffold(
       // STATIC: The bar at the top with the title.
       appBar: AppBar(
-        title: const Text('My Study Planner'),
+        title: const Text('My Study Planner ☣'),
       ),
 
       // STATIC: Everything under the top bar.
@@ -37,7 +37,7 @@ class MyHomePage extends StatelessWidget {
             padding: EdgeInsets.all(16.0),
             child: Text(
               'My Study Goals',
-              style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
+              style: TextStyle(fontSize: 30, fontWeight: FontWeight.bold),
             ),
           ),
 
