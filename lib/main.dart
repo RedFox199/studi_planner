@@ -48,24 +48,24 @@ class MyHomePage extends StatelessWidget {
                 // STATIC: First card.
                 Card(
                   child: ListTile(
-                    title: Text('Mathematics'),
-                    subtitle: Text('4 hours'),
+                    title: Text('Quantum Mechanics'),
+                    subtitle: Text('30 mins'),
                   ),
                 ),
 
                 // STATIC: Second card.
                 Card(
                   child: ListTile(
-                    title: Text('Physics'),
-                    subtitle: Text('3 hours'),
+                    title: Text('Geology Theory'),
+                    subtitle: Text('26 hours'),
                   ),
                 ),
 
                 // STATIC: Third card.
                 Card(
                   child: ListTile(
-                    title: Text('Database Systems'),
-                    subtitle: Text('5 hours'),
+                    title: Text('Astrology Science'),
+                    subtitle: Text('1 min'),
                   ),
                 ),
               ],
