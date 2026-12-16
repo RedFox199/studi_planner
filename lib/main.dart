@@ -1,0 +1,84 @@
+import 'package:flutter/material.dart';
+
+void main() {
+  runApp(const MyApp());
+}
+
+// STATIC: MyApp is the whole app.
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'My Study Planner',
+      home: const MyHomePage(),
+    );
+  }
+}
+
+// STATIC: This is the page that opens first.
+class MyHomePage extends StatelessWidget {
+  const MyHomePage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      // STATIC: The bar at the top with the title.
+      appBar: AppBar(
+        title: const Text('My Study Planner'),
+      ),
+
+      // STATIC: Everything under the top bar.
+      body: Column(
+        children: <Widget>[
+          // STATIC: The heading above my goals.
+          const Padding(
+            padding: EdgeInsets.all(16.0),
+            child: Text(
+              'My Study Goals',
+              style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
+            ),
+          ),
+
+          // STATIC: The list with my three goals.
+          Expanded(
+            child: ListView(
+              children: <Widget>[
+                // STATIC: First card.
+                Card(
+                  child: ListTile(
+                    title: Text('Mathematics'),
+                    subtitle: Text('4 hours'),
+                  ),
+                ),
+
+                // STATIC: Second card.
+                Card(
+                  child: ListTile(
+                    title: Text('Physics'),
+                    subtitle: Text('3 hours'),
+                  ),
+                ),
+
+                // STATIC: Third card.
+                Card(
+                  child: ListTile(
+                    title: Text('Database Systems'),
+                    subtitle: Text('5 hours'),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+
+      // STATIC: The plus button. It does nothing yet.
+      floatingActionButton: FloatingActionButton(
+        onPressed: () {},
+        child: const Icon(Icons.add),
+      ),
+    );
+  }
+}
