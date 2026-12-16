@@ -36,8 +36,8 @@ class MyHomePage extends StatelessWidget {
           const Padding(
             padding: EdgeInsets.all(16.0),
             child: Text(
-              'My Study Goals',
-              style: TextStyle(fontSize: 30, fontWeight: FontWeight.bold),
+              'Ultimate Super Duper Study Planner for Sigmas',
+              style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
             ),
           ),
 
