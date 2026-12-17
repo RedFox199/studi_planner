@@ -13,3 +13,11 @@
 phase one:
 
 ![alt text](image.png)
+
+phase two:
+
+before toggling:
+![alt text](image-2.png)
+
+after toggling:
+![alt text](image-3.png)
