@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   runApp(const MyApp());
@@ -18,54 +18,15 @@ class MyApp extends StatelessWidget {
 }
 
 // STATIC: This is the page that opens first.
-class MyHomePage extends StatefulWidget {
+class MyHomePage extends StatelessWidget {
   const MyHomePage({super.key});
-
-  @override
-  State<MyHomePage> createState() => _MyHomePageState();
-}
-
-// LOGIC: This class holds my goals and my functions.
-class _MyHomePageState extends State<MyHomePage> {
-  // LOGIC: My goals live in this list.
-  List<Map<String, dynamic>> _goals = [
-    {'subject': 'Mathematics', 'hours': 4, 'done': false},
-    {'subject': 'Physics', 'hours': 3, 'done': false},
-    {'subject': 'Database Systems', 'hours': 5, 'done': false},
-  ];
-
-  // LOGIC: This function adds a sample goal.
-  void _addGoal() {
-    setState(() {
-      _goals.add({
-        'subject': 'Sample Goal',
-        'hours': 1,
-        'done': false,
-      });
-    });
-  }
-
-  // LOGIC: This function makes a done goal not done, and the other way around.
-  void _toggleGoal(int index) {
-    setState(() {
-      bool done = _goals[index]['done'];
-      _goals[index]['done'] = !done;
-    });
-  }
-
-  // LOGIC: This function removes one goal.
-  void _deleteGoal(int index) {
-    setState(() {
-      _goals.removeAt(index);
-    });
-  }
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       // STATIC: The bar at the top with the title.
       appBar: AppBar(
-        title: const Text('My Study Planner'),
+        title: const Text('My Study Planner ☣'),
       ),
 
       // STATIC: Everything under the top bar.
@@ -75,62 +36,53 @@ class _MyHomePageState extends State<MyHomePage> {
           const Padding(
             padding: EdgeInsets.all(16.0),
             child: Text(
-              'My Study Goals',
-              style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
+              'Ultimate Super Duper Study Planner for Sigmas',
+              style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
             ),
           ),
 
-          // CONNECTION: The list on screen is built from my goals list.
+          // STATIC: The list with my three goals.
           Expanded(
-            child: ListView.builder(
-              itemCount: _goals.length,
-              itemBuilder: (BuildContext context, int index) {
-                String subject = _goals[index]['subject'];
-                int hours = _goals[index]['hours'];
-                bool done = _goals[index]['done'];
-
-                // STATIC: One card for each goal.
-                return Card(
+            child: ListView(
+              children: <Widget>[
+                // STATIC: First card.
+                Card(
                   child: ListTile(
-                    leading: Checkbox(
-                      value: done,
-                      onChanged: (value) {
-                        _toggleGoal(index);
-                      },
-                    ),
-                    title: Text(
-                      subject,
-                      style: TextStyle(
-                        decoration: done
-                            ? TextDecoration.lineThrough
-                            : TextDecoration.none,
-                      ),
-                    ),
-                    subtitle: Text('$hours hours'),
-                    trailing: IconButton(
-                      icon: const Icon(Icons.delete),
-                      onPressed: () {
-                        _deleteGoal(index);
-                      },
-                    ),
-                    onTap: () {
-                      _toggleGoal(index);
-                    },
+                    title: Text('Quantum Mechanics'),
+                    subtitle: Text('30 mins'),
                   ),
-                );
-              },
+                ),
+
+                // STATIC: Second card.
+                Card(
+                  child: ListTile(
+                    title: Text('Geology Theory'),
+                    subtitle: Text('26 hours'),
+                  ),
+                ),
+
+                // STATIC: Third card.
+                Card(
+                  child: ListTile(
+                    title: Text('Astrology Science'),
+                    subtitle: Text('1 min'),
+                  ),
+                ),
+              ],
             ),
           ),
         ],
       ),
 
-      // CONNECTION: The plus button calls my add function.
+      // STATIC: The plus button. It does nothing yet.
       floatingActionButton: FloatingActionButton(
-        onPressed: () {
-          _addGoal();
-        },
+        onPressed: () {},
         child: const Icon(Icons.add),
       ),
     );
   }
 }
+
+
+//slim shady
+//no more
