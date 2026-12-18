@@ -26,6 +26,8 @@ class MyHomePage extends StatelessWidget {
     return Scaffold(
       // STATIC: The bar at the top with the title.
       appBar: AppBar(
+        backgroundColor: Colors.blue,
+foregroundColor: Colors.white,
         title: const Text('My Study Planner ☣'),
       ),
 
@@ -47,6 +49,12 @@ class MyHomePage extends StatelessWidget {
               children: <Widget>[
                 // STATIC: First card.
                 Card(
+                  color: Colors.white,
+                    elevation: 5,
+                      margin: const EdgeInsets.symmetric(
+    horizontal: 12,
+    vertical: 8,
+  ),
                   child: ListTile(
                     title: Text('Quantum Mechanics'),
                     subtitle: Text('30 mins'),
@@ -55,6 +63,12 @@ class MyHomePage extends StatelessWidget {
 
                 // STATIC: Second card.
                 Card(
+                  color: Colors.white,
+                    elevation: 5,
+                      margin: const EdgeInsets.symmetric(
+    horizontal: 12,
+    vertical: 8,
+  ),
                   child: ListTile(
                     title: Text('Geology Theory'),
                     subtitle: Text('26 hours'),
@@ -63,6 +77,12 @@ class MyHomePage extends StatelessWidget {
 
                 // STATIC: Third card.
                 Card(
+                  color: Colors.white,
+                    elevation: 5,
+                      margin: const EdgeInsets.symmetric(
+    horizontal: 12,
+    vertical: 8,
+  ),
                   child: ListTile(
                     title: Text('Astrology Science'),
                     subtitle: Text('1 min'),
